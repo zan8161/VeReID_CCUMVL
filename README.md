@@ -17,7 +17,7 @@ Python version : __3.10.12__
     - e.g. ```pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121```
 
 
-下載reid model :  https://drive.google.com/file/d/1NHu_7e_616b9ySXU5xJgskiRWAHcMdRl/view?usp=drive_link
+下載reid model :  https://drive.google.com/file/d/1kAeqozPfy7ODdvkr04X0hnvunMsCsd_P/view?usp=sharing
 
 放到 ```./checkpoints/stage2/transreid_256/v1/```
 
